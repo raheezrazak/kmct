@@ -55,13 +55,13 @@ function layout(req, { title, body, active = '', back = null, hideFab = false, w
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#ffffff">
+<meta name="theme-color" content="#050608">
 <title>${title ? title + ' · ' : ''}${center}</title>
 <link rel="manifest" href="/static/manifest.webmanifest">
 <link rel="icon" href="/static/icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/static/icon-192.png">
-<link rel="stylesheet" href="/static/app.css?v=1">
-<script src="/static/app.js?v=1" defer></script>
+<link rel="stylesheet" href="/static/app.css?v=2">
+<script src="/static/app.js?v=2" defer></script>
 </head>
 <body class="${user ? 'has-nav' : ''}">
 ${user ? html`<header class="topbar">

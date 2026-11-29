@@ -65,7 +65,17 @@ npm start
 
 The database is created at `data/tuition.db`. It comes with classes 8A–8D, 9A–9D and 10A–10D, each at ₹2,500 a month. Change fees and the centre details in **Settings**.
 
-## Deploy on an Ubuntu VPS
+## Deploy on the shared course server
+
+Everything is in `CLAUDE.md` → **Deployment**. In short, run this from your own computer:
+
+```bash
+ssh -o StrictHostKeyChecking=accept-new raheezrazak@187.127.162.81 "git clone https://github.com/raheezrazak/kmct.git ~/apps/tuition && bash ~/apps/tuition/deploy/course-server/setup.sh"
+```
+
+It runs on 127.0.0.1:3100 as a `systemctl --user` service, with no sudo. The address is https://raheezrazak.dhilber.in.
+
+## Deploy on your own Ubuntu VPS
 
 1. Point a domain, e.g. `tuition.yourdomain.com`, to the server's IP with an A record.
 2. On the server:

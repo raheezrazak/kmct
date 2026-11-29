@@ -14,7 +14,7 @@ fees.generateDues();
 
 const app = express();
 app.disable('x-powered-by');
-app.set('trust proxy', 'loopback'); // behind nginx on the same machine
+app.set('trust proxy', 1); // HTTPS ends at the reverse proxy in front of the app
 
 app.use((req, res, next) => {
   res.setHeader('X-Content-Type-Options', 'nosniff');

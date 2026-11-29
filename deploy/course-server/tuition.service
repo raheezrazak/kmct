@@ -1,0 +1,11 @@
+[Unit]
+Description=tuition
+
+[Service]
+WorkingDirectory=%h/apps/tuition
+EnvironmentFile=%h/.config/tuition.env
+ExecStart=/usr/bin/node --disable-warning=ExperimentalWarning server.js
+Restart=on-failure
+
+[Install]
+WantedBy=default.target
